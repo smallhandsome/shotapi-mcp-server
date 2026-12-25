@@ -4,6 +4,8 @@ Give your AI Agent eyes. One command, zero install.
 
 [![GitHub stars](https://img.shields.io/github/stars/smallhandsome/shotapi-mcp-server)](https://github.com/smallhandsome/shotapi-mcp-server)
 [![MCP Registry](https://img.shields.io/badge/MCP-Registry-blue)](https://registry.modelcontextprotocol.io/servers/io.github.smallhandsome/shotapi-mcp-server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-smallhandsome-shotapi-mcp-server-aa65c6e4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-smallhandsome-shotapi-mcp-server-aa65c6e4)
+
 
 [中文文档](README_CN.md)
 
